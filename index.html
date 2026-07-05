@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E&amp;P Finhealth — Usa la IA y convierte tus finanzas en una herramienta para crecer</title>
+<meta name="description" content="E&P Finhealth: contabilidad, planeación tributaria y transformación con IA para PYMES en Colombia. Menos impuestos, más claridad, más crecimiento.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=Poppins:wght@300;400;500;600;700&family=League+Spartan:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+  body { background: #FAF9F5; font-family: 'Poppins', sans-serif; color: #1a1a1a; -webkit-font-smoothing: antialiased; line-height: 1.6; }
+  img { max-width: 100%; }
+  ::selection { background: #96F878; color: #0C2B15; }
+
+  @keyframes epfloat { 0%,100%{ transform: translateY(0); } 50%{ transform: translateY(-9px); } }
+  @keyframes epspin { to { transform: rotate(360deg); } }
+  @keyframes epdrift1 { 0%,100%{ transform: translate(0,0) scale(1); } 50%{ transform: translate(6%, 5%) scale(1.12); } }
+  @keyframes epdrift2 { 0%,100%{ transform: translate(0,0) scale(1); } 50%{ transform: translate(-6%, -4%) scale(1.1); } }
+  @keyframes epdrift3 { 0%,100%{ transform: translate(0,0) scale(1); } 50%{ transform: translate(4%, -6%) scale(1.15); } }
+
+  /* Hover states (ported from the prototype's style-hover attributes) */
+  .nav-link { transition: color .18s ease; }
+  .nav-link:hover { color: #21BF61; }
+  .nav-cta { transition: background .18s ease, color .18s ease; }
+  .nav-cta:hover { background: #21BF61; color: #fff; }
+  .btn-dark { transition: background .18s ease; }
+  .btn-dark:hover { background: #000; }
+  .btn-underline { transition: opacity .18s ease; }
+  .btn-underline:hover { opacity: .55; }
+  .btn-respuesta { transition: background .18s ease; }
+  .btn-respuesta:hover { background: #161616; }
+  .service-head { transition: background .16s ease; }
+  .service-head:hover { background: #F3F2EC; }
+  .contact-wa { transition: background .18s ease, color .18s ease; }
+  .contact-wa:hover { background: #21BF61; color: #fff; }
+  .contact-mail { transition: border-color .18s ease; }
+  .contact-mail:hover { border-color: #96F878; }
+
+  /* Services accordion */
+  .service-panel { display: none; }
+  .service.open .service-panel { display: block; }
+  .service .service-sign::after { content: "+"; }
+  .service.open .service-sign::after { content: "\2013"; }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; }
+    html { scroll-behavior: auto; }
+  }
+
+  /* Responsive fallbacks — desktop layout is the reference design */
+  @media (max-width: 900px) {
+    .nav-links { gap: 18px !important; }
+    .nav-links .nav-link { display: none; }
+    .grid-2, .grid-tech, .grid-cta { grid-template-columns: 1fr !important; gap: 40px !important; }
+    .mosaic { grid-template-columns: 1fr !important; grid-template-rows: auto !important; min-height: 0 !important; }
+    .mosaic .mosaic-big { grid-row: auto !important; min-height: 360px; }
+    .impacto-grid, .metodo-grid, .compare-grid { grid-template-columns: 1fr !important; }
+    .service-head { grid-template-columns: 40px 1fr auto !important; }
+    .service-head .service-tag { display: none; }
+    .service-panel .service-body { grid-template-columns: 1fr !important; gap: 26px !important; }
+    h1 { font-size: 38px !important; }
+  }
+  @media (max-width: 560px) {
+    nav .nav-inner, header .hero-inner, section, footer { padding-left: 22px !important; padding-right: 22px !important; }
+  }
+</style>
+</head>
+<body>
+
+<div style="background:#FAF9F5;">
+
+  <!-- NAV -->
+  <nav style="position:sticky; top:0; z-index:60; background:rgba(250,249,245,0.86); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); border-bottom:1px solid #E7E6DF;">
+    <div class="nav-inner" style="max-width:1280px; margin:0 auto; padding:0 40px; height:80px; display:flex; align-items:center; justify-content:space-between;">
+      <a href="#top" style="display:flex; align-items:center; gap:11px; text-decoration:none;">
+        <span style="width:12px; height:12px; border-radius:50%; background:#96F878; box-shadow:0 0 0 5px rgba(150,248,120,0.2);"></span>
+        <span style="font-family:'Newsreader',serif; font-weight:500; font-size:25px; color:#161616; letter-spacing:-0.5px;">E&amp;P <span style="color:#6a716a;">Finhealth</span></span>
+      </a>
+      <div class="nav-links" style="display:flex; align-items:center; gap:32px;">
+        <a href="#servicios" class="nav-link" style="font-size:14px; font-weight:500; color:#2a2f2a; text-decoration:none;">Servicios</a>
+        <a href="#respuesta" class="nav-link" style="font-size:14px; font-weight:500; color:#2a2f2a; text-decoration:none;">La Respuesta E&amp;P</a>
+        <a href="#tecnologia" class="nav-link" style="font-size:14px; font-weight:500; color:#2a2f2a; text-decoration:none;">Tecnología</a>
+        <a href="#impacto" class="nav-link" style="font-size:14px; font-weight:500; color:#2a2f2a; text-decoration:none;">Impacto</a>
+        <a href="#contacto" class="nav-cta" style="display:inline-flex; align-items:center; gap:8px; background:#96F878; color:#0C2B15; font-family:'League Spartan',sans-serif; font-weight:700; font-size:12.5px; letter-spacing:1px; text-transform:uppercase; padding:12px 22px; border-radius:50px; text-decoration:none; white-space:nowrap;">Diagnóstico gratis <span style="font-size:14px;">→</span></a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO (banner animado) -->
+  <header id="top" style="position:relative; overflow:hidden; background:#E7FBD8;">
+    <div aria-hidden="true" style="position:absolute; inset:-10% -5%; overflow:hidden;">
+      <div style="position:absolute; width:760px; height:760px; top:-22%; left:-12%; border-radius:50%; background:radial-gradient(closest-side, #7FFFB2, rgba(127,255,178,0)); filter:blur(40px); animation:epdrift1 17s ease-in-out infinite;"></div>
+      <div style="position:absolute; width:720px; height:720px; top:-16%; right:-14%; border-radius:50%; background:radial-gradient(closest-side, #2FE0A6, rgba(47,224,166,0)); filter:blur(50px); animation:epdrift2 21s ease-in-out infinite;"></div>
+      <div style="position:absolute; width:680px; height:680px; bottom:-30%; left:22%; border-radius:50%; background:radial-gradient(closest-side, #79EF66, rgba(121,239,102,0)); filter:blur(48px); animation:epdrift3 19s ease-in-out infinite;"></div>
+      <div style="position:absolute; width:520px; height:520px; top:6%; left:32%; border-radius:50%; background:radial-gradient(closest-side, rgba(255,255,255,0.92), rgba(255,255,255,0)); filter:blur(44px); animation:epdrift2 24s ease-in-out infinite;"></div>
+      <div style="position:absolute; top:-40%; left:34%; width:26%; height:180%; transform:rotate(16deg); background:linear-gradient(90deg, rgba(40,210,180,0) 0%, rgba(40,210,180,0.5) 50%, rgba(40,210,180,0) 100%); filter:blur(38px); animation:epdrift1 26s ease-in-out infinite;"></div>
+    </div>
+    <div aria-hidden="true" style="position:absolute; inset:0; background:radial-gradient(60% 85% at 24% 52%, rgba(247,255,238,0.55), rgba(247,255,238,0) 62%);"></div>
+
+    <div class="hero-inner" style="position:relative; width:100%; max-width:1280px; margin:0 auto; padding:56px 40px; text-align:center; display:flex; flex-direction:column; align-items:center;">
+      <h1 style="font-family:'League Spartan',sans-serif; font-size:52px; font-weight:600; line-height:1.05; letter-spacing:-1px; color:#0d2917; max-width:1180px; margin:0 auto 8px; text-align:center;">usa la <span style="font-style:italic; font-weight:500;">IA</span> y convierte tus <span style="font-style:italic; font-weight:500;">finanzas</span><br>en una herramienta para <span style="font-style:italic; font-weight:500;">crecer</span>.</h1>
+      <p style="font-size:20px; color:#1c3d28; max-width:540px; margin:0 auto 38px;">Estamos hechas para empresarios que necesitan algo más que un contador que firma papeles una vez al año.</p>
+      <div style="display:flex; gap:14px; flex-wrap:wrap; align-items:center; justify-content:center;">
+        <a href="#contacto" class="btn-dark" style="display:inline-flex; align-items:center; gap:10px; background:#0d2917; color:#96F878; font-family:'League Spartan',sans-serif; font-weight:700; font-size:13px; letter-spacing:1px; text-transform:uppercase; padding:17px 32px; border-radius:50px; text-decoration:none; box-shadow:0 18px 40px -18px rgba(13,41,23,0.6);">Diagnóstico gratuito <span style="font-size:15px;">→</span></a>
+        <a href="#servicios" class="btn-underline" style="display:inline-flex; align-items:center; gap:10px; color:#0d2917; font-family:'League Spartan',sans-serif; font-weight:700; font-size:13px; letter-spacing:1px; text-transform:uppercase; padding:17px 8px; text-decoration:none; border-bottom:2px solid #0d2917;">Ver cómo trabajamos</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOSAICO DESTACADOS -->
+  <section style="background:#FAF9F5; padding:48px 40px 96px;">
+    <div style="max-width:1280px; margin:0 auto;">
+      <div style="display:flex; align-items:flex-end; justify-content:space-between; gap:24px; flex-wrap:wrap; margin-bottom:30px;">
+        <h2 style="font-family:'Newsreader',serif; font-size:38px; font-weight:400; letter-spacing:-0.6px; color:#161616; max-width:560px;">Una aliada con rostro, criterio y tecnología</h2>
+        <p style="font-size:13.5px; color:#6a716a; max-width:300px;">Un equipo con nombre y responsabilidad firmada detrás de cada decisión financiera de tu empresa.</p>
+      </div>
+      <div class="mosaic" style="display:grid; grid-template-columns:1.5fr 1fr; grid-template-rows:1fr 1fr; gap:18px; min-height:600px;">
+        <!-- big -->
+        <div class="mosaic-big" style="grid-row:span 2; position:relative; border-radius:18px; overflow:hidden; background:#0B0B0B;">
+          <img src="assets/paola.png" alt="El equipo detrás de E&amp;P Finhealth" style="width:100%; height:100%; display:block; object-fit:cover;">
+          <a href="#respuesta" style="position:absolute; inset:auto 0 0 0; padding:44px 34px 32px; background:linear-gradient(0deg, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0) 100%); text-decoration:none; display:block;">
+            <div style="font-family:'League Spartan',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:#96F878; margin-bottom:8px;">Tu aliada estratégica</div>
+            <div style="font-family:'Newsreader',serif; font-size:32px; font-weight:400; color:#fff; letter-spacing:-0.4px; max-width:400px;">El equipo detrás de E&amp;P Finhealth</div>
+          </a>
+        </div>
+        <!-- right top: IA abstract -->
+        <a href="#tecnologia" style="position:relative; border-radius:18px; overflow:hidden; text-decoration:none; min-height:260px; background:radial-gradient(75% 90% at 72% 38%, rgba(150,248,120,0.95) 0%, rgba(43,199,102,0.55) 16%, rgba(11,11,11,0) 46%), radial-gradient(120% 120% at 18% 92%, #16361f 0%, rgba(11,11,11,0) 55%), #0B0B0B;">
+          <div style="position:absolute; inset:0; padding:30px 32px; display:flex; flex-direction:column; justify-content:space-between;">
+            <div style="font-family:'League Spartan',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:#bdbdbd;">Lidera con ventaja</div>
+            <div>
+              <div style="font-family:'Newsreader',serif; font-size:28px; font-weight:400; color:#fff; letter-spacing:-0.3px; margin-bottom:14px;">Inteligencia artificial aplicada a tus finanzas</div>
+              <span style="display:inline-flex; align-items:center; gap:8px; color:#96F878; font-family:'League Spartan',sans-serif; font-weight:700; font-size:12.5px; letter-spacing:1px; text-transform:uppercase;">Explorar <span>→</span></span>
+            </div>
+          </div>
+        </a>
+        <!-- right bottom: transformación lines -->
+        <a href="#contacto" style="position:relative; border-radius:18px; overflow:hidden; text-decoration:none; min-height:260px; background:repeating-linear-gradient(125deg, #0B0B0B 0px, #0B0B0B 22px, #11261a 22px, #11261a 24px), #0B0B0B;">
+          <div style="position:absolute; top:-40px; right:-40px; width:220px; height:220px; border-radius:50%; background:radial-gradient(closest-side, rgba(150,248,120,0.5), rgba(150,248,120,0) 70%);"></div>
+          <div style="position:absolute; inset:0; padding:30px 32px; display:flex; flex-direction:column; justify-content:space-between;">
+            <div style="font-family:'League Spartan',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:#bdbdbd;">Construir el futuro</div>
+            <div>
+              <div style="font-family:'Newsreader',serif; font-size:28px; font-weight:400; color:#fff; letter-spacing:-0.3px; margin-bottom:14px;">Empieza tu transformación</div>
+              <span style="display:inline-flex; align-items:center; gap:8px; color:#96F878; font-family:'League Spartan',sans-serif; font-weight:700; font-size:12.5px; letter-spacing:1px; text-transform:uppercase;">Comenzar <span>→</span></span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESPUESTA E&P -->
+  <section id="respuesta" style="background:#E7F6DD; padding:104px 40px;">
+    <div class="grid-2" style="max-width:1280px; margin:0 auto; display:grid; grid-template-columns:1fr 1fr; gap:72px; align-items:center;">
+      <div>
+        <div style="font-family:'League Spartan',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:3px; text-transform:uppercase; color:#1c7a44; margin-bottom:20px;">La Respuesta E&amp;P</div>
+        <h2 style="font-family:'Newsreader',serif; font-size:52px; font-weight:400; line-height:1.02; letter-spacing:-1px; color:#13311f; margin-bottom:22px;">Respuestas a tus preguntas financieras más difíciles</h2>
+        <p style="font-size:17px; color:#26432f; margin-bottom:18px;">¿Conviene este crédito? ¿Cuánto gano realmente por línea de negocio? ¿Cuándo necesitaré financiación? No te entregamos solo datos — te decimos qué significan y qué deberías hacer.</p>
+        <p style="font-size:17px; color:#26432f; margin-bottom:34px;">Reunimos quince años de criterio contable y el poder del análisis con IA para guiarte hacia lo que más importa ahora.</p>
+        <a href="#contacto" class="btn-respuesta" style="display:inline-flex; align-items:center; gap:10px; background:#0B0B0B; color:#96F878; font-family:'League Spartan',sans-serif; font-weight:700; font-size:13px; letter-spacing:1px; text-transform:uppercase; padding:16px 30px; border-radius:50px; text-decoration:none;">Haznos una pregunta <span style="font-size:15px;">→</span></a>
+      </div>
+      <div style="position:relative; height:420px;">
+        <div style="position:absolute; width:260px; height:260px; border-radius:50%; top:30px; left:60px; background:radial-gradient(closest-side at 36% 30%, #F2FDE9, #B6F09A 42%, #6FD978 72%, #2FA85A); box-shadow:0 30px 60px -30px rgba(47,168,90,0.6);"></div>
+        <div style="position:absolute; width:170px; height:170px; border-radius:50%; top:0; right:60px; background:radial-gradient(closest-side at 35% 30%, #EAFBE0, #9CE986 48%, #4FC468 80%); animation:epfloat 8s ease-in-out infinite;"></div>
+        <div style="position:absolute; width:120px; height:120px; border-radius:50%; bottom:20px; right:30px; background:radial-gradient(closest-side at 38% 32%, #F2FDE9, #C7F4AE 45%, #7BE08A 80%); animation:epfloat 6.5s ease-in-out infinite;"></div>
+        <div style="position:absolute; width:80px; height:80px; border-radius:50%; bottom:60px; left:20px; background:radial-gradient(closest-side at 38% 32%, #EAFBE0, #ABEE92 50%, #5ECE72); animation:epfloat 7.5s ease-in-out infinite;"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS (acordeón) -->
+  <section id="servicios" style="background:#FAF9F5; padding:104px 40px;">
+    <div style="max-width:1100px; margin:0 auto;">
+      <div style="margin-bottom:40px;">
+        <div style="font-family:'League Spartan',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:3px; text-transform:uppercase; color:#21BF61; margin-bottom:16px;">Portafolio</div>
+        <h2 style="font-family:'Newsreader',serif; font-size:48px; font-weight:400; letter-spacing:-1px; color:#161616; max-width:640px; line-height:1.02; margin-bottom:16px;">Siete servicios estratégicos para tu salud financiera</h2>
+        <p style="font-size:16px; color:#3a4039; max-width:620px;">Desde la operación contable hasta la transformación digital con IA — todo integrado en un solo equipo experto.</p>
+      </div>
+      <div id="services-accordion" style="border-bottom:1px solid #E2E1DB;"></div>
+    </div>
+  </section>
+
+  <!-- IMPACTO (verde sobre negro) -->
+  <section id="impacto" style="background:#0B0B0B; padding:104px 40px;">
+    <div style="max-width:1280px; margin:0 auto;">
+      <div style="max-width:680px; margin-bottom:56px;">
+        <div style="font-family:'League Spartan',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:3px; text-transform:uppercase; color:#96F878; margin-bottom:18px;">Impacto</div>
+        <h2 style="font-family:'Newsreader',serif; font-size:48px; font-weight:400; line-height:1.02; letter-spacing:-1px; color:#fff;">Resultados reales, medibles y documentados</h2>
+      </div>
+      <div class="impacto-grid" style="display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:rgba(255,255,255,0.1); border:1px solid rgba(255,255,255,0.1); border-radius:16px; overflow:hidden;">
+        <div style="background:#0B0B0B; padding:40px 34px;"><div style="font-family:'Newsreader',serif; font-size:62px; font-weight:500; color:#96F878; line-height:0.9; letter-spacing:-2px; margin-bottom:14px;">15–30%</div><div style="font-size:14px; color:rgba(255,255,255,0.7);">Reducción promedio en carga tributaria, de forma 100% legal</div></div>
+        <div style="background:#0B0B0B; padding:40px 34px;"><div style="font-family:'Newsreader',serif; font-size:62px; font-weight:500; color:#96F878; line-height:0.9; letter-spacing:-2px; margin-bottom:14px;">10h+</div><div style="font-size:14px; color:rgba(255,255,255,0.7);">Horas mensuales liberadas de gestión administrativa</div></div>
+        <div style="background:#0B0B0B; padding:40px 34px;"><div style="font-family:'Newsreader',serif; font-size:62px; font-weight:500; color:#96F878; line-height:0.9; letter-spacing:-2px; margin-bottom:14px;">$0</div><div style="font-size:14px; color:rgba(255,255,255,0.7);">Multas DIAN pagadas por nuestros clientes activos</div></div>
+        <div style="background:#0B0B0B; padding:40px 34px;"><div style="font-family:'Newsreader',serif; font-size:62px; font-weight:500; color:#96F878; line-height:0.9; letter-spacing:-2px; margin-bottom:14px;">60 días</div><div style="font-size:14px; color:rgba(255,255,255,0.7);">Para tener tu contabilidad completamente al día desde cero</div></div>
+        <div style="background:#0B0B0B; padding:40px 34px;"><div style="font-family:'Newsreader',serif; font-size:62px; font-weight:500; color:#96F878; line-height:0.9; letter-spacing:-2px; margin-bottom:14px;">12/12</div><div style="font-size:14px; color:rgba(255,255,255,0.7);">Meses al año con comunicación directa y acompañamiento real</div></div>
+        <div style="background:#0B0B0B; padding:40px 34px;"><div style="font-family:'Newsreader',serif; font-size:62px; font-weight:500; color:#96F878; line-height:0.9; letter-spacing:-2px; margin-bottom:14px;">3–8×</div><div style="font-size:14px; color:rgba(255,255,255,0.7);">ROI típico del servicio de planeación tributaria estratégica</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECNOLOGÍA -->
+  <section id="tecnologia" style="background:#FAF9F5; padding:104px 40px;">
+    <div class="grid-tech" style="max-width:1280px; margin:0 auto; display:grid; grid-template-columns:0.85fr 1.15fr; gap:64px; align-items:center;">
+      <div style="position:relative; height:440px; border-radius:20px; overflow:hidden; background:radial-gradient(70% 80% at 60% 40%, rgba(150,248,120,0.9) 0%, rgba(43,199,102,0.5) 18%, rgba(11,11,11,0) 48%), radial-gradient(120% 120% at 15% 95%, #16361f 0%, rgba(11,11,11,0) 55%), #0B0B0B;">
+        <div style="position:absolute; width:300px; height:300px; border-radius:50%; top:70px; left:90px; border:1px solid rgba(150,248,120,0.25);"></div>
+        <div style="position:absolute; width:200px; height:200px; border-radius:50%; top:120px; left:140px; border:1px solid rgba(150,248,120,0.4);"></div>
+        <div style="position:absolute; width:90px; height:90px; border-radius:50%; top:175px; left:195px; background:radial-gradient(closest-side at 38% 32%, #EAFBE0, #7BE86B 55%, #2BC766); animation:epfloat 6s ease-in-out infinite;"></div>
+      </div>
+      <div>
+        <div style="font-family:'League Spartan',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:3px; text-transform:uppercase; color:#21BF61; margin-bottom:20px;">Tecnología</div>
+        <h2 style="font-family:'Newsreader',serif; font-size:46px; font-weight:400; line-height:1.03; letter-spacing:-1px; color:#161616; margin-bottom:18px;">La IA no reemplaza a tu contadora — la hace mucho mejor</h2>
+        <p style="font-size:16px; color:#3a4039; margin-bottom:32px; max-width:560px;">Somos las únicas en el segmento PYME colombiano que combinamos quince años de criterio contable con análisis inteligente de datos: información más rápida, análisis más profundo y menos errores humanos.</p>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px;">
+          <div style="border-left:2px solid #96F878; padding:4px 0 4px 16px;"><div style="font-family:'League Spartan',sans-serif; font-weight:700; font-size:14px; color:#161616; margin-bottom:4px;">Procesamiento de documentos</div><p style="font-size:12.5px; color:#6a716a;">Facturas y soportes con velocidad y precisión.</p></div>
+          <div style="border-left:2px solid #96F878; padding:4px 0 4px 16px;"><div style="font-family:'League Spartan',sans-serif; font-weight:700; font-size:14px; color:#161616; margin-bottom:4px;">Alertas proactivas</div><p style="font-size:12.5px; color:#6a716a;">Patrones inusuales detectados en tiempo real.</p></div>
+          <div style="border-left:2px solid #96F878; padding:4px 0 4px 16px;"><div style="font-family:'League Spartan',sans-serif; font-weight:700; font-size:14px; color:#161616; margin-bottom:4px;">Proyecciones financieras</div><p style="font-size:12.5px; color:#6a716a;">Escenarios simulados; tú decides con datos.</p></div>
+          <div style="border-left:2px solid #96F878; padding:4px 0 4px 16px;"><div style="font-family:'League Spartan',sans-serif; font-weight:700; font-size:14px; color:#161616; margin-bottom:4px;">Optimización tributaria</div><p style="font-size:12.5px; color:#6a716a;">La ruta legal que minimiza tu carga impositiva.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MÉTODO 90 DÍAS -->
+  <section style="background:#FFFFFF; padding:104px 40px; border-top:1px solid #E2E1DB;">
+    <div style="max-width:1100px; margin:0 auto;">
+      <div style="font-family:'League Spartan',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:3px; text-transform:uppercase; color:#21BF61; margin-bottom:16px;">Método Claridad 360°</div>
+      <h2 style="font-family:'Newsreader',serif; font-size:44px; font-weight:400; letter-spacing:-1px; color:#161616; margin-bottom:48px;">Tu transformación en 90 días</h2>
+      <div class="metodo-grid" style="display:grid; grid-template-columns:repeat(3,1fr); gap:28px;">
+        <div>
+          <div style="display:flex; align-items:center; gap:14px; margin-bottom:18px;"><span style="font-family:'Newsreader',serif; font-size:30px; color:#21BF61;">01</span><span style="height:1px; flex:1; background:#E2E1DB;"></span></div>
+          <div style="font-family:'League Spartan',sans-serif; font-size:13px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:#161616; margin-bottom:16px;">Mes 1 — Diagnóstico</div>
+          <ul style="list-style:none; display:flex; flex-direction:column; gap:9px;">
+            <li style="font-size:14px; color:#3a4039; display:flex; gap:9px;"><span style="color:#21BF61;">→</span> Procesos contables claros y organizados</li>
+            <li style="font-size:14px; color:#3a4039; display:flex; gap:9px;"><span style="color:#21BF61;">→</span> Obligaciones del mes al día</li>
+            <li style="font-size:14px; color:#3a4039; display:flex; gap:9px;"><span style="color:#21BF61;">→</span> Diagnóstico honesto de tu situación real</li>
+          </ul>
+        </div>
+        <div>
+          <div style="display:flex; align-items:center; gap:14px; margin-bottom:18px;"><span style="font-family:'Newsreader',serif; font-size:30px; color:#21BF61;">02</span><span style="height:1px; flex:1; background:#E2E1DB;"></span></div>
+          <div style="font-family:'League Spartan',sans-serif; font-size:13px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:#161616; margin-bottom:16px;">Mes 2 — Organización</div>
+          <ul style="list-style:none; display:flex; flex-direction:column; gap:9px;">
+            <li style="font-size:14px; color:#3a4039; display:flex; gap:9px;"><span style="color:#21BF61;">→</span> Contabilidad 100% consolidada</li>
+            <li style="font-size:14px; color:#3a4039; display:flex; gap:9px;"><span style="color:#21BF61;">→</span> Estados financieros reales disponibles</li>
+            <li style="font-size:14px; color:#3a4039; display:flex; gap:9px;"><span style="color:#21BF61;">→</span> Saldos DIAN identificados y gestionados</li>
+          </ul>
+        </div>
+        <div>
+          <div style="display:flex; align-items:center; gap:14px; margin-bottom:18px;"><span style="font-family:'Newsreader',serif; font-size:30px; color:#21BF61;">03</span><span style="height:1px; flex:1; background:#E2E1DB;"></span></div>
+          <div style="font-family:'League Spartan',sans-serif; font-size:13px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:#161616; margin-bottom:16px;">Mes 3 — Estrategia</div>
+          <ul style="list-style:none; display:flex; flex-direction:column; gap:9px;">
+            <li style="font-size:14px; color:#3a4039; display:flex; gap:9px;"><span style="color:#21BF61;">→</span> Plan tributario anual personalizado</li>
+            <li style="font-size:14px; color:#3a4039; display:flex; gap:9px;"><span style="color:#21BF61;">→</span> Sabes cuánto gana exactamente tu empresa</li>
+            <li style="font-size:14px; color:#3a4039; display:flex; gap:9px;"><span style="color:#21BF61;">→</span> Dashboard inteligente activo y funcionando</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPARATIVA -->
+  <section style="background:#FAF9F5; padding:104px 40px; border-top:1px solid #E2E1DB;">
+    <div style="max-width:1100px; margin:0 auto;">
+      <div style="font-family:'League Spartan',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:3px; text-transform:uppercase; color:#21BF61; margin-bottom:16px;">Por qué E&amp;P</div>
+      <h2 style="font-family:'Newsreader',serif; font-size:44px; font-weight:400; letter-spacing:-1px; color:#161616; margin-bottom:40px;">La diferencia real, sin rodeos</h2>
+      <div class="compare-grid" style="display:grid; grid-template-columns:repeat(2,1fr); gap:18px;">
+        <div style="background:#fff; border:1px solid #E2E1DB; border-radius:14px; padding:28px 30px;"><div style="font-family:'Newsreader',serif; font-size:21px; color:#161616; margin-bottom:8px;">Hablas siempre con expertos</div><p style="font-size:14px; color:#6a716a;">El contador informal es variable; la firma grande te asigna un junior.</p></div>
+        <div style="background:#fff; border:1px solid #E2E1DB; border-radius:14px; padding:28px 30px;"><div style="font-family:'Newsreader',serif; font-size:21px; color:#161616; margin-bottom:8px;">IA en todos los servicios</div><p style="font-size:14px; color:#6a716a;">No es un extra costoso ni exclusivo de corporativos: es parte de cómo trabajamos para cada PYME.</p></div>
+        <div style="background:#fff; border:1px solid #E2E1DB; border-radius:14px; padding:28px 30px;"><div style="font-family:'Newsreader',serif; font-size:21px; color:#161616; margin-bottom:8px;">Disponibles los 12 meses</div><p style="font-size:14px; color:#6a716a;">WhatsApp directo todo el año, no solo en temporada de renta. Acompañamiento continuo, sin desapariciones.</p></div>
+        <div style="background:#0B0B0B; border:1px solid #0B0B0B; border-radius:14px; padding:28px 30px;"><div style="font-family:'Newsreader',serif; font-size:21px; color:#96F878; margin-bottom:8px;">Responsabilidad firmada</div><p style="font-size:14px; color:rgba(255,255,255,0.78);">Cada documento lleva nuestra tarjeta profesional — responsabilidad legal y ética real, a un costo pensado para PYMES.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GARANTÍA -->
+  <section style="background:#E7F6DD; padding:90px 40px;">
+    <div style="max-width:900px; margin:0 auto; text-align:center;">
+      <div style="font-family:'League Spartan',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:3px; text-transform:uppercase; color:#1c7a44; margin-bottom:22px;">Respaldo profesional</div>
+      <h2 style="font-family:'Newsreader',serif; font-size:40px; font-weight:400; line-height:1.12; letter-spacing:-0.6px; color:#13311f;">"Firmamos con nuestra tarjeta profesional. Eso no es una promesa — es una obligación legal que asumimos contigo."</h2>
+      <p style="font-size:15px; color:#26432f; margin-top:24px;">Erika &amp; Paola Cataño · Contadoras Públicas Tituladas · Fundadoras de E&amp;P Finhealth</p>
+    </div>
+  </section>
+
+  <!-- CTA / CONTACTO -->
+  <section id="contacto" style="background:#0B0B0B; padding:108px 40px;">
+    <div class="grid-cta" style="max-width:1100px; margin:0 auto; display:grid; grid-template-columns:1.2fr 0.8fr; gap:64px; align-items:center;">
+      <div>
+        <div style="font-family:'League Spartan',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:3px; text-transform:uppercase; color:#96F878; margin-bottom:20px;">El siguiente paso</div>
+        <h2 style="font-family:'Newsreader',serif; font-size:54px; font-weight:400; line-height:1.0; letter-spacing:-1.2px; color:#fff; margin-bottom:22px;">Empieza con un diagnóstico gratuito de 30 minutos</h2>
+        <p style="font-size:17px; color:rgba(255,255,255,0.72); max-width:480px;">Sin contrato, sin presión. Al final sabrás cómo están tus finanzas hoy y qué podrías ganar con una gestión estratégica e inteligente.</p>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:14px;">
+        <a href="https://wa.me/573116434557" class="contact-wa" style="display:flex; align-items:center; justify-content:space-between; gap:12px; background:#96F878; color:#0C2B15; border-radius:14px; padding:22px 26px; text-decoration:none;">
+          <span><span style="display:block; font-family:'League Spartan',sans-serif; font-size:11px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; opacity:0.7;">WhatsApp directo</span><span style="font-family:'Newsreader',serif; font-size:22px;">+57 311 643 4557</span></span>
+          <span style="font-size:22px;">→</span>
+        </a>
+        <a href="mailto:info@epfinhealth.com" class="contact-mail" style="display:flex; align-items:center; justify-content:space-between; gap:12px; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.16); color:#fff; border-radius:14px; padding:22px 26px; text-decoration:none;">
+          <span><span style="display:block; font-family:'League Spartan',sans-serif; font-size:11px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:#96F878;">Correo</span><span style="font-family:'Newsreader',serif; font-size:22px;">info<span>@</span>epfinhealth.com</span></span>
+          <span style="font-size:22px; color:#96F878;">→</span>
+        </a>
+        <div style="display:flex; gap:10px; align-items:center; padding:4px 4px 0; color:rgba(255,255,255,0.5); font-size:13px;">Colombia · atención nacional · Medellín · Bogotá · Cali</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer style="background:#070707; padding:38px 40px;">
+    <div style="max-width:1280px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px;">
+      <div style="display:flex; align-items:center; gap:11px;">
+        <span style="width:10px; height:10px; border-radius:50%; background:#96F878;"></span>
+        <span style="font-family:'Newsreader',serif; font-weight:500; font-size:20px; color:rgba(255,255,255,0.9);">E&amp;P <span style="color:rgba(255,255,255,0.5);">Finhealth</span></span>
+      </div>
+      <span style="font-family:'Newsreader',serif; font-style:italic; font-size:15px; color:rgba(255,255,255,0.45);">Menos impuestos, más claridad, más crecimiento.</span>
+      <span style="font-size:11px; color:rgba(255,255,255,0.3); letter-spacing:0.5px;">Erika &amp; Paola Cataño · Contadoras Públicas · Colombia 2025</span>
+    </div>
+  </footer>
+
+</div>
+
+<script>
+// Services data (ported from the prototype's DCLogic component).
+const services = [
+  {
+    title: "Transformación con Inteligencia Artificial",
+    tag: "Exclusivo",
+    what: "El servicio que ninguna otra firma contable ofrece a PYMES en Colombia: diseñamos y ejecutamos planes para incorporar IA en tus procesos contables, financieros y administrativos — innovación real y eficiencia desde adentro.",
+    includes: [
+      "Diagnóstico de procesos y mapa de oportunidades de IA",
+      "Dashboard financiero inteligente con los KPIs del negocio",
+      "Automatización de facturación, conciliaciones y reportes",
+      "Simulación de escenarios y detección de anomalías",
+      "Capacitación del equipo y soporte continuo"
+    ],
+    results: [
+      "Procesos que funcionan solos — tu equipo rinde más",
+      "Información en tiempo real para decidir con datos",
+      "Anticipación a problemas de liquidez antes de que ocurran",
+      "Ventaja competitiva difícil de copiar"
+    ],
+    who: "PYMES en crecimiento que quieren modernizar sus finanzas y competir con datos."
+  },
+  {
+    title: "Asesoría y consultoría estratégica",
+    tag: "Ticket alto",
+    what: "Cuando necesitas respuestas, no solo datos. Te explicamos qué dice tu contabilidad, qué significa para tu negocio y qué deberías hacer — ideal para expansión, socios, crédito o reestructuración.",
+    includes: [
+      "Diagnóstico financiero profundo de tu empresa",
+      "Análisis de costos, márgenes y rentabilidad real",
+      "Interpretación de estados financieros en lenguaje de negocio",
+      "Consultas tributarias específicas documentadas",
+      "Análisis de escenarios financieros con IA"
+    ],
+    results: [
+      "Certeza antes de decisiones de alto impacto",
+      "Claridad sobre la rentabilidad real por línea",
+      "Gastos innecesarios y márgenes mejorables identificados",
+      "Respaldo profesional firmado en decisiones críticas"
+    ],
+    who: "Empresarios con decisiones grandes que requieren criterio experto antes de actuar."
+  },
+  {
+    title: "Outsourcing contable y tributario",
+    tag: "Mensual",
+    what: "Tu departamento contable completo — sin el costo de tener uno interno. Contabilidad, impuestos, declaraciones y obligaciones ante la DIAN al día, con cero sorpresas y comunicación directa todo el año.",
+    includes: [
+      "Contabilización mensual de todas las operaciones",
+      "Estados financieros mensuales con análisis de negocio",
+      "IVA, retención en la fuente y seguridad social",
+      "Cumplimiento DIAN permanente — cero sanciones",
+      "Comunicación directa vía WhatsApp todo el año"
+    ],
+    results: [
+      "Cero sanciones ni multas DIAN",
+      "Claridad mensual sobre la salud financiera",
+      "10+ horas al mes liberadas de gestión administrativa",
+      "Tranquilidad para enfocarte en crecer"
+    ],
+    who: "PYMES activas con movimiento mensual que quieren crecer con orden financiero."
+  },
+  {
+    title: "Planeación tributaria estratégica",
+    tag: "Alto ROI",
+    what: "El servicio más rentable que puedes contratar. No es evasión — es usar la ley para pagar lo justo y ni un peso más. Analizamos tu estructura, optimizamos tu régimen y construimos un plan anual 100% legal.",
+    includes: [
+      "Diagnóstico tributario del año anterior",
+      "Plan tributario anual personalizado",
+      "Identificación de deducciones y beneficios fiscales",
+      "Simulación de escenarios con IA",
+      "Seguimiento trimestral y declaración de renta jurídica"
+    ],
+    results: [
+      "Reducción legal de carga tributaria del 15% al 30%",
+      "Ahorro de $2M a $8M al año según el negocio",
+      "Cero multas por errores en declaraciones",
+      "ROI de 3x a 8x el costo del servicio el primer año"
+    ],
+    who: "Empresas que sienten que pagan demasiados impuestos o no tienen estructura fiscal optimizada."
+  },
+  {
+    title: "Declaración de renta — personas naturales",
+    tag: "Temporada",
+    what: "Para freelancers, creadores, consultores y cualquier persona natural que deba declarar. Verificamos tu obligación, calculamos tu impuesto, revisamos saldos a favor y presentamos todo sin errores.",
+    includes: [
+      "Verificación de obligación de declarar",
+      "Organización de soportes y deducciones aplicables",
+      "Verificación de saldos a favor con la DIAN",
+      "Preparación, presentación y explicación del resultado",
+      "Gestión de devolución de saldo a favor si aplica"
+    ],
+    results: [
+      "Declaración correcta y a tiempo, sin riesgo",
+      "Deducciones legales maximizadas",
+      "Recuperación de dinero pagado de más",
+      "Tranquilidad total ante la DIAN todo el año"
+    ],
+    who: "Freelancers, creadores digitales, consultores y empleados con ingresos adicionales."
+  },
+  {
+    title: "Revisoría fiscal",
+    tag: "Obligatorio",
+    what: "El inspector independiente que tu empresa necesita — por ley o por estrategia. Verificamos que tus estados financieros reflejen la realidad, que el control interno funcione y que cumplas las normas vigentes.",
+    includes: [
+      "Revisión mensual de operaciones y soportes",
+      "Dictamen sobre estados financieros anuales",
+      "Evaluación y mejora del control interno",
+      "Informes a la asamblea o junta directiva",
+      "Verificación de cumplimiento legal y tributario"
+    ],
+    results: [
+      "Cumplimiento pleno de la obligación legal",
+      "Detección temprana de errores e irregularidades",
+      "Credibilidad ante bancos, socios e inversionistas",
+      "Control interno que protege el patrimonio"
+    ],
+    who: "Sociedades que superan los topes legales o requieren control independiente por su estructura."
+  },
+  {
+    title: "Formalización y puesta en marcha",
+    tag: "Para empezar",
+    what: "Para negocios que empiezan o que llevan tiempo en la informalidad. Elegimos la estructura jurídica adecuada, configuramos tu contabilidad desde cero y arrancamos con las obligaciones claras y bajo control.",
+    includes: [
+      "Asesoría para elegir el régimen tributario óptimo",
+      "Configuración inicial del sistema contable",
+      "Registro y RUT ante la DIAN",
+      "Definición de la política contable",
+      "Plan completo de obligaciones del año"
+    ],
+    results: [
+      "Negocio formal y bien estructurado desde el día uno",
+      "Régimen tributario óptimo para tu tamaño",
+      "Claridad sobre qué pagar y cuándo",
+      "Base sólida para crecer sin errores del pasado"
+    ],
+    who: "Emprendedores nuevos y negocios informales que quieren dar el salto a la formalidad."
+  }
+];
+
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+function buildServices() {
+  const root = document.getElementById("services-accordion");
+  root.innerHTML = services.map((s, i) => {
+    const idx2 = String(i + 1).padStart(2, "0");
+    const includes = s.includes.map((it) =>
+      `<li style="font-size:13.5px; color:#3a4039; padding:8px 0; border-bottom:1px solid #ECEBE4; display:flex; gap:10px;"><span style="color:#21BF61; font-weight:700;">✓</span> ${esc(it)}</li>`
+    ).join("");
+    const results = s.results.map((r) =>
+      `<div style="display:flex; align-items:flex-start; gap:11px; margin-bottom:12px;"><span style="width:6px; height:6px; border-radius:50%; background:#96F878; margin-top:8px; flex-shrink:0;"></span><p style="font-size:13.5px; color:rgba(255,255,255,0.85);">${esc(r)}</p></div>`
+    ).join("");
+    return `
+      <div class="service" data-index="${i}" style="border-top:1px solid #E2E1DB;">
+        <div class="service-head" role="button" tabindex="0" aria-expanded="false" aria-controls="service-panel-${i}" style="cursor:pointer; display:grid; grid-template-columns:54px 1fr auto 34px; gap:22px; align-items:center; padding:26px 6px;">
+          <span style="font-family:'League Spartan',sans-serif; font-size:15px; font-weight:700; color:#21BF61;">${idx2}</span>
+          <span style="font-family:'Newsreader',serif; font-size:26px; font-weight:400; color:#161616; letter-spacing:-0.3px;">${esc(s.title)}</span>
+          <span class="service-tag" style="font-family:'League Spartan',sans-serif; font-size:10.5px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:#0C2B15; background:#D9F5CB; padding:5px 12px; border-radius:50px;">${esc(s.tag)}</span>
+          <span class="service-sign" style="font-family:'Newsreader',serif; font-size:30px; color:#21BF61; text-align:center; line-height:1;"></span>
+        </div>
+        <div class="service-panel" id="service-panel-${i}" role="region">
+          <div class="service-body" style="display:grid; grid-template-columns:1fr 1fr; gap:48px; padding:8px 6px 38px;">
+            <div>
+              <p style="font-size:15px; color:#3a4039; margin-bottom:20px;">${esc(s.what)}</p>
+              <div style="font-family:'League Spartan',sans-serif; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:#21BF61; margin-bottom:12px;">Qué incluye</div>
+              <ul style="list-style:none;">${includes}</ul>
+            </div>
+            <div>
+              <div style="background:#0B0B0B; border-radius:14px; padding:26px 28px; margin-bottom:16px;">
+                <div style="font-family:'League Spartan',sans-serif; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:#96F878; margin-bottom:16px;">Resultados que compras</div>
+                ${results}
+              </div>
+              <p style="font-size:12.5px; color:#6a716a;"><span style="color:#1c7a44; font-weight:600;">Para quién:</span> ${esc(s.who)}</p>
+            </div>
+          </div>
+        </div>
+      </div>`;
+  }).join("");
+
+  const items = Array.from(root.querySelectorAll(".service"));
+  function toggle(item) {
+    const isOpen = item.classList.contains("open");
+    items.forEach((el) => {
+      el.classList.remove("open");
+      el.querySelector(".service-head").setAttribute("aria-expanded", "false");
+    });
+    if (!isOpen) {
+      item.classList.add("open");
+      item.querySelector(".service-head").setAttribute("aria-expanded", "true");
+    }
+  }
+  items.forEach((item) => {
+    const head = item.querySelector(".service-head");
+    head.addEventListener("click", () => toggle(item));
+    head.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(item); }
+    });
+  });
+
+  // Open the first service by default (matches the prototype's initial state: open = 0).
+  if (items[0]) {
+    items[0].classList.add("open");
+    items[0].querySelector(".service-head").setAttribute("aria-expanded", "true");
+  }
+}
+
+buildServices();
+</script>
+
+</body>
+</html>
